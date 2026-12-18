@@ -1,0 +1,21 @@
+{
+  "note": "Simulated 3D (5x6x6) drone landing grid world with stochastic wind and 3D obstacles.",
+  "seeds": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "episodes": 2000,
+  "q_learning": {
+    "mean_reward_last_100": 46.048,
+    "std_reward_last_100": 27.873,
+    "landing_success_rate_last_100": 0.73
+  },
+  "sarsa": {
+    "mean_reward_last_100": 63.644,
+    "std_reward_last_100": 17.9,
+    "landing_success_rate_last_100": 0.796
+  }
+}
