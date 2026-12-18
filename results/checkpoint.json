@@ -1,0 +1,67 @@
+{
+  "completed": {
+    "DecisionTree": {
+      "cv_f1": 0.7493,
+      "cv_recall": 0.6632,
+      "elapsed_sec": 23.02,
+      "n_trials": 16,
+      "best_params": {
+        "max_depth": 6,
+        "min_samples_split": 29,
+        "min_samples_leaf": 19,
+        "class_weight": null
+      }
+    },
+    "KNN": {
+      "cv_f1": 0.6622,
+      "cv_recall": 0.6033,
+      "elapsed_sec": 13.02,
+      "n_trials": 25,
+      "best_params": {
+        "n_neighbors": 3,
+        "weights": "uniform",
+        "metric": "manhattan"
+      }
+    },
+    "RandomForest": {
+      "cv_f1": 0.7547,
+      "cv_recall": 0.6639,
+      "elapsed_sec": 38.33,
+      "n_trials": 25,
+      "best_params": {
+        "n_estimators": 150,
+        "max_depth": 17,
+        "min_samples_leaf": 2,
+        "class_weight": null
+      }
+    },
+    "XGBoost": {
+      "cv_f1": 0.7823,
+      "cv_recall": 0.6972,
+      "elapsed_sec": 43.54,
+      "n_trials": 30,
+      "best_params": {
+        "use_pos_weight": false,
+        "n_estimators": 360,
+        "learning_rate": 0.1653219404419534,
+        "max_depth": 3,
+        "subsample": 0.6591379350461717,
+        "colsample_bytree": 0.8557564290029147,
+        "min_child_weight": 2
+      }
+    },
+    "ANN": {
+      "cv_f1": 0.7692,
+      "cv_recall": 0.7895,
+      "elapsed_sec": 50.51,
+      "n_trials": 20,
+      "best_params": {
+        "h1": 256,
+        "h2": 128,
+        "dropout": 0.11612339690139767,
+        "lr": 0.002339944592736908,
+        "epochs": 8
+      }
+    }
+  }
+}

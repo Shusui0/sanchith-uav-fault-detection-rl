@@ -1,0 +1,102 @@
+{
+  "data_info": {
+    "labeled_flights": 46,
+    "train_flights": 36,
+    "test_flights": 10,
+    "train_windows": 7066,
+    "train_class_counts": {
+      "0": 5990,
+      "1": 1076
+    },
+    "test_windows": 2172,
+    "test_class_counts": {
+      "0": 1718,
+      "1": 454
+    },
+    "num_features": 155
+  },
+  "test_flights": [
+    {
+      "flight": "carbonZ_2018-07-18-15-53-31_2_engine_failure",
+      "fault_category": "engines",
+      "n_windows": 174,
+      "n_fault_windows": 30
+    },
+    {
+      "flight": "carbonZ_2018-07-30-17-20-01_engine_failure_with_emr_traj",
+      "fault_category": "engines",
+      "n_windows": 210,
+      "n_fault_windows": 38
+    },
+    {
+      "flight": "carbonZ_2018-07-30-17-36-35_engine_failure_with_emr_traj",
+      "fault_category": "engines",
+      "n_windows": 310,
+      "n_fault_windows": 47
+    },
+    {
+      "flight": "carbonZ_2018-09-11-14-22-07_1_engine_failure",
+      "fault_category": "engines",
+      "n_windows": 224,
+      "n_fault_windows": 18
+    },
+    {
+      "flight": "carbonZ_2018-09-11-14-52-54_left_aileron__right_aileron__failure",
+      "fault_category": "aileron",
+      "n_windows": 463,
+      "n_fault_windows": 256
+    },
+    {
+      "flight": "carbonZ_2018-09-11-15-05-11_1_elevator_failure",
+      "fault_category": "elevator",
+      "n_windows": 148,
+      "n_fault_windows": 25
+    },
+    {
+      "flight": "carbonZ_2018-09-11-15-06-34_3_rudder_left_failure",
+      "fault_category": "rudder",
+      "n_windows": 135,
+      "n_fault_windows": 18
+    },
+    {
+      "flight": "carbonZ_2018-10-05-15-52-12_1_no_failure",
+      "fault_category": "no_failure",
+      "n_windows": 175,
+      "n_fault_windows": 0
+    },
+    {
+      "flight": "carbonZ_2018-10-05-15-52-12_2_no_failure",
+      "fault_category": "no_failure",
+      "n_windows": 92,
+      "n_fault_windows": 0
+    },
+    {
+      "flight": "carbonZ_2018-10-18-11-04-00_engine_failure_with_emr_traj",
+      "fault_category": "engines",
+      "n_windows": 241,
+      "n_fault_windows": 22
+    }
+  ],
+  "rl": {
+    "note": "Simulated 3D (5x6x6) drone landing grid world with stochastic wind and 3D obstacles.",
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "episodes": 2000,
+    "q_learning": {
+      "mean_reward_last_100": 46.048,
+      "std_reward_last_100": 27.873,
+      "landing_success_rate_last_100": 0.73
+    },
+    "sarsa": {
+      "mean_reward_last_100": 63.644,
+      "std_reward_last_100": 17.9,
+      "landing_success_rate_last_100": 0.796
+    }
+  },
+  "total_runtime_seconds": 171.74
+}
